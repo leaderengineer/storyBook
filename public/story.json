@@ -1,0 +1,76 @@
+{
+  "story": [
+    {
+      "id": 1,
+      "title": "1-sahifa",
+      "image": "./images/1.png",
+      "text": "Bir bor ekan, bir yo'q ekan. Qadim zamonda kambag'al bir chol va kampir yashar ekan. Ularning farzandi bo'lmagan, kunlarini mehnat qilib o'tkazishar ekan."
+    },
+    {
+      "id": 2,
+      "title": "2-sahifa",
+      "image": "./images/2.png",
+      "text": "Bir kuni chol baliq ovlash uchun daryo bo'yiga boribdi. To'riga oddiy baliq emas, sehrli oltin baliq ilinibdi."
+    },
+    {
+      "id": 3,
+      "title": "3-sahifa",
+      "image": "./images/3.png",
+      "text": "Oltin baliq: 'Meni qo'yib yuborsang, senga sehrli dasturxon beraman. Uni yozsang, istagan taoming paydo bo'ladi', debdi."
+    },
+    {
+      "id": 4,
+      "title": "4-sahifa",
+      "image": "./images/4.png",
+      "text": "Chol dasturxonni olib uyiga qaytayotganda yo'lda bir ochko'z boyning uyida tunab qolibdi. Boy dasturxonning sehrini bilib qolibdi."
+    },
+    {
+      "id": 5,
+      "title": "5-sahifa",
+      "image": "./images/5.png",
+      "text": "Kechasi boy sehrli dasturxonni oddiy dasturxonga almashtirib qo'yibdi. Chol esa bundan bexabar uyiga qaytibdi."
+    },
+    {
+      "id": 6,
+      "title": "6-sahifa",
+      "image": "./images/6.png",
+      "text": "Uyga kelgach, chol dasturxonni yozibdi, ammo hech qanday taom paydo bo'lmabdi. Chol yana daryo bo'yiga borib, oltin baliqqa bo'lgan voqeani aytib beribdi."
+    },
+    {
+      "id": 7,
+      "title": "7-sahifa",
+      "image": "./images/7.png",
+      "text": "Oltin baliq cholga bu safar sehrli xurjun beribdi. Xurjundan oltin va kumushlar chiqarkan. Chol yana boyning uyida tunab qolibdi."
+    },
+    {
+      "id": 8,
+      "title": "8-sahifa",
+      "image": "./images/8.png",
+      "text": "Ochko'z boy yana sehrli xurjunni almashtirib qo'yibdi. Chol uyiga borgach, xurjun ham ishlamabdi. Chol yana oltin baliq oldiga qaytibdi."
+    },
+    {
+      "id": 9,
+      "title": "9-sahifa",
+      "image": "./images/9.png",
+      "text": "Bu safar oltin baliq cholga sehrli 'Ur to'qmoq'ni beribdi. 'Ur to'qmoq!' desang, u aybdorni uradi. 'To'xta!' desang, urishni bas qiladi', debdi."
+    },
+    {
+      "id": 10,
+      "title": "10-sahifa",
+      "image": "./images/10.png",
+      "text": "Chol yana boyning uyiga kiribdi. Boy ur to'qmoqni ham o'g'irlamoqchi bo'lganida, to'qmoq boyni rosa savalabdi. Boy qo'rqib ketib, sehrli dasturxon va xurjunni qaytarib beribdi."
+    },
+    {
+      "id": 11,
+      "title": "11-sahifa",
+      "image": "./images/11.png",
+      "text": "Chol barcha sehrli buyumlarini olib uyiga qaytibdi. Endi u va kampir to'kin-sochin, baxtli hayot kechiribdilar."
+    },
+    {
+      "id": 12,
+      "title": "12-sahifa",
+      "image": "./images/12.png",
+      "text": "Shundan keyin ochko'z boy o'z qilmishidan pushaymon bo'libdi. Chol va kampir esa halollik va sabrning mukofotini ko'rib, umrlarining oxirigacha tinch va baxtli yashabdilar."
+    }
+  ]
+}
